@@ -1,0 +1,10 @@
+{
+  "john": {
+    "password": "1234",
+    "email": "john@gmail.com"
+  },
+  "geet": {
+    "password": "5678",
+    "email": "geet@gmail.com"
+  }
+}
